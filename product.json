@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Merino Wool Structured Overcoat",
+    "description": "Tailored from heavyweight double-faced Italian merino wool with a clean notch lapel, horn buttons, and a relaxed architectural silhouette built for cold-weather layering.",
+    "price": 12499,
+    "stock": 18,
+    "category": "Apparel",
+    "subCategory": "Outerwear",
+    "brand": "Atelier Studio",
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["S", "M", "L", "XL"],
+    "rating": 4.8,
+    "numReviews": 14,
+    "isActive": true,
+    "isFeatured": true,
+    "salesCount": 92
+  },
+  {
+    "name": "Waxed Cotton Field Jacket",
+    "description": "Weather-resistant Scottish waxed cotton jacket featuring bellows pockets, corduroy collar trim, and breathable organic cotton twill lining.",
+    "price": 8999,
+    "stock": 4,
+    "category": "Apparel",
+    "subCategory": "Outerwear",
+    "brand": "Nordic Loom",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["S", "M", "L"],
+    "rating": 4.6,
+    "numReviews": 9,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 64
+  },
+  {
+    "name": "Cashmere Ribbed Crewneck",
+    "description": "Ultra-soft 2-ply Mongolian cashmere sweater knitted in a dense fisherman rib stitch with reinforced collar and cuffs for lasting shape retention.",
+    "price": 6499,
+    "stock": 25,
+    "category": "Apparel",
+    "subCategory": "Knitwear",
+    "brand": "Nordic Loom",
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["XS", "S", "M", "L", "XL"],
+    "rating": 4.9,
+    "numReviews": 21,
+    "isActive": true,
+    "isFeatured": true,
+    "salesCount": 140
+  },
+  {
+    "name": "Pleated Wide-Leg Wool Trousers",
+    "description": "High-waisted double-pleated trousers woven from breathable tropical wool with adjustable side tabs and a fluid drape.",
+    "price": 5299,
+    "stock": 22,
+    "category": "Apparel",
+    "subCategory": "Trousers",
+    "brand": "Atelier Studio",
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["28", "30", "32", "34", "36"],
+    "rating": 4.5,
+    "numReviews": 11,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 58
+  },
+  {
+    "name": "Japanese Selvedge Oxford Shirt",
+    "description": "Cut from yarn-dyed shuttle-loomed Japanese Oxford cotton with mother-of-pearl buttons, single chest pocket, and box-pleated back yoke.",
+    "price": 3799,
+    "stock": 32,
+    "category": "Apparel",
+    "subCategory": "Shirts",
+    "brand": "Kuro Craft",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["S", "M", "L", "XL"],
+    "rating": 4.7,
+    "numReviews": 18,
+    "isActive": true,
+    "isFeatured": true,
+    "salesCount": 115
+  },
+  {
+    "name": "Minimalist Nappa Leather Sneakers",
+    "description": "Hand-stitched full-grain Italian nappa leather low-top sneakers set on natural Margom rubber cupsoles with calfskin-lined footbeds.",
+    "price": 7999,
+    "stock": 14,
+    "category": "Footwear",
+    "subCategory": "Sneakers",
+    "brand": "Veloce",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "rating": 4.8,
+    "numReviews": 26,
+    "isActive": true,
+    "isFeatured": true,
+    "salesCount": 175
+  },
+  {
+    "name": "Goodyear Welted Chelsea Boots",
+    "description": "Constructed with storm-welted French box calfskin, elasticated side gussets, and stacked leather soles with Vibram heel caps.",
+    "price": 11299,
+    "stock": 3,
+    "category": "Footwear",
+    "subCategory": "Boots",
+    "brand": "Veloce",
+    "images": [
+      "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["UK 8", "UK 9", "UK 10"],
+    "rating": 4.9,
+    "numReviews": 15,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 88
+  },
+  {
+    "name": "Suede Penny Loafers",
+    "description": "Unlined water-repellent Spanish suede loafers crafted for sockless comfort with hand-sewn aprons and flexible leather outsoles.",
+    "price": 8499,
+    "stock": 0,
+    "category": "Footwear",
+    "subCategory": "Loafers",
+    "brand": "Veloce",
+    "images": [
+      "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["UK 7", "UK 8", "UK 9", "UK 10"],
+    "rating": 4.4,
+    "numReviews": 7,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 42
+  },
+  {
+    "name": "Vegetable-Tanned Leather Tote",
+    "description": "Structured everyday carryall cut from full-grain Tuscan vegetable-tanned leather with solid brass hardware and padded 16-inch laptop sleeve.",
+    "price": 9499,
+    "stock": 12,
+    "category": "Accessories",
+    "subCategory": "Bags",
+    "brand": "Atelier Studio",
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Espresso", "Cognac", "Obsidian"],
+    "rating": 4.9,
+    "numReviews": 19,
+    "isActive": true,
+    "isFeatured": true,
+    "salesCount": 132
+  },
+  {
+    "name": "Ballistic Nylon Weekender Duffel",
+    "description": "Cabin-sized travel duffel engineered from 1680D ballistic nylon with waterproof YKK zippers, leather grip handles, and quick-access shoe compartment.",
+    "price": 6899,
+    "stock": 19,
+    "category": "Accessories",
+    "subCategory": "Bags",
+    "brand": "Nomad Goods",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Charcoal", "Olive"],
+    "rating": 4.6,
+    "numReviews": 12,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 76
+  },
+  {
+    "name": "Bauhaus Automatic Dress Watch",
+    "description": "38mm brushed 316L stainless steel timepiece housing a Japanese Miyota 9015 automatic movement beneath domed sapphire crystal.",
+    "price": 15999,
+    "stock": 8,
+    "category": "Accessories",
+    "subCategory": "Watches",
+    "brand": "Chronos Lab",
+    "images": [
+      "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Silver / Black Strap", "Silver / Tan Strap"],
+    "rating": 4.9,
+    "numReviews": 31,
+    "isActive": true,
+    "isFeatured": true,
+    "salesCount": 154
+  },
+  {
+    "name": "Acetate Polarized Sunglasses",
+    "description": "Hand-polished Japanese Takiron cellulose acetate frames fitted with Carl Zeiss polarized nylon lenses offering 100% UVA/UVB protection.",
+    "price": 4599,
+    "stock": 28,
+    "category": "Accessories",
+    "subCategory": "Eyewear",
+    "brand": "Chronos Lab",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Tortoise", "Matte Black"],
+    "rating": 4.5,
+    "numReviews": 10,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 69
+  },
+  {
+    "name": "Hand-Thrown Stoneware Tea Set",
+    "description": "Wheel-thrown stoneware teapot with matching four cups finished in a speckled matte mineral glaze, fired at 1280°C for thermal durability.",
+    "price": 3299,
+    "stock": 16,
+    "category": "Home & Living",
+    "subCategory": "Ceramics",
+    "brand": "Kuro Craft",
+    "images": [
+      "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Sandstone", "Ash Slate"],
+    "rating": 4.8,
+    "numReviews": 16,
+    "isActive": true,
+    "isFeatured": true,
+    "salesCount": 108
+  },
+  {
+    "name": "Sculptural Travertine Table Lamp",
+    "description": "Carved natural Italian travertine stone base paired with a warm diffused linen drum shade and solid brass rotary dimmer switch.",
+    "price": 7499,
+    "stock": 5,
+    "category": "Home & Living",
+    "subCategory": "Lighting",
+    "brand": "Form & Clay",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Warm Travertine"],
+    "rating": 4.7,
+    "numReviews": 8,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 51
+  },
+  {
+    "name": "Belgian Flax Linen Throw Blanket",
+    "description": "Stonewashed 100% Belgian flax linen throw with subtle herringbone weave and raw eyelash fringe, softening naturally with every wash.",
+    "price": 4199,
+    "stock": 21,
+    "category": "Home & Living",
+    "subCategory": "Textiles",
+    "brand": "Nordic Loom",
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Oatmeal", "Sage", "Terracotta"],
+    "rating": 4.6,
+    "numReviews": 13,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 82
+  },
+  {
+    "name": "Architectural Matte Espresso Vessel",
+    "description": "Double-walled ceramic pour-over carafe and two tasting tumblers designed for clean extraction and heat retention.",
+    "price": 2499,
+    "stock": 30,
+    "category": "Home & Living",
+    "subCategory": "Ceramics",
+    "brand": "Form & Clay",
+    "images": [
+      "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Matte Chalk", "Charcoal"],
+    "rating": 4.7,
+    "numReviews": 22,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 124
+  },
+  {
+    "name": "Brushed Aluminum Desk Lamp",
+    "description": "Precision-milled anodized aluminum task lamp featuring stepless color-temperature dimming (2700K–4500K) and weighted solid base.",
+    "price": 5899,
+    "stock": 11,
+    "category": "Home & Living",
+    "subCategory": "Lighting",
+    "brand": "Chronos Lab",
+    "images": [
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["Anodized Silver", "Space Black"],
+    "rating": 4.8,
+    "numReviews": 14,
+    "isActive": true,
+    "isFeatured": true,
+    "salesCount": 95
+  },
+  {
+    "name": "Organic Supima Cotton Heavy Tee",
+    "description": "280gsm heavyweight Peruvian Supima cotton jersey tee with enzyme wash finish and structured bound collar.",
+    "price": 1699,
+    "stock": 45,
+    "category": "Apparel",
+    "subCategory": "Shirts",
+    "brand": "Atelier Studio",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    ],
+    "variants": ["S", "M", "L", "XL"],
+    "rating": 4.5,
+    "numReviews": 29,
+    "isActive": true,
+    "isFeatured": false,
+    "salesCount": 210
+  }
+]
